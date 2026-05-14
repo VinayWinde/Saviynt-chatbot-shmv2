@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -63,3 +64,6 @@ Run Development Mode:
 Bash
 npm run dev
 >>>>>>> 97fb36705f3199d8843613fb270a9a0bfabdf3ae
+=======
+# Saviynt-chatbot-shmv2
+>>>>>>> 3cdb024b3e5060aa445ea37e26096a83d2bc8cd2
