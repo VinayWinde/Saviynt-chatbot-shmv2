@@ -1,69 +1,8 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# React + Vite
+# SaviBot Digital Twin (v2.0) 🔐
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# SaviyntBot 🛡️
-SaviyntBot is an enterprise-grade Identity & Access Management (IAM) assistant designed for the Saviynt Identity Cloud. It leverages AI to simplify complex data exploration through natural language.
-
-🚀 Overview
-SaviyntBot serves as an intelligent bridge between human language and complex relational databases. It allows IAM engineers and auditors to query identity data, risk levels, and entitlements without writing manual SQL.
-
-✨ Key Features
-NL2SQL Engine: Translates plain English into precise SQL queries for Saviynt schemas.
-
-Futuristic UI: A high-performance "Security Console" aesthetic featuring Glassmorphism and light navy styling.
-
-Tactical Navigation: Custom-designed "History" and "Schema" explorers with industrial, angular button designs.
-
-WhatsApp-Style Interface: A familiar chat environment with a custom-themed identity icon wallpaper (Shields, Users, and Keys).
-
-Secure Architecture: Built with React + Vite, utilizing environment variables for secure API management.
-
-🛠️ Technical Stack
-Frontend: React 18, Vite
-
-Styling: Modern CSS3 (Flexbox, Grid, Clip-path, Backdrop-filters)
-
-Intelligence: OpenRouter API (Meta-Llama 3.3 / Claude)
-
-Security: Dotenv for environment variable protection
-
-📦 Installation & Setup
-Clone the repository:
-
-Bash
-git clone(https://github.com/VinayWinde/Saviynt-Chatbot/blob/main/README.md)
-cd saviynt-sql-bot
-Install dependencies:
-
-Bash
-npm install
-Configure Environment Variables:
-Create a .env file in the root directory and add your keys:
-
-Code snippet
-VITE_OPENROUTER_API_KEY=your_key_here
-VITE_OPENROUTER_MODEL=meta-llama/llama-3.3-70b-instruct:free
-Run Development Mode:
-
-Bash
-npm run dev
->>>>>>> 97fb36705f3199d8843613fb270a9a0bfabdf3ae
-=======
-# Saviynt-chatbot-shmv2
->>>>>>> 3cdb024b3e5060aa445ea37e26096a83d2bc8cd2
+A production-grade Identity Governance and Administration (IGA) simulation tool. This project uses a 12-table relational database model to simulate the Saviynt Identity Cloud environment, allowing users to perform complex audits and provisioning checks using natural language.🚀 Key FeaturesNatural Language to SQL: Uses OpenRouter (LLM) to translate complex English questions into precise AlaSQL queries.12-Table Relational Engine: A full Digital Twin architecture featuring Identities, Accounts, Security Systems, Roles, Entitlements, Requests, and SoD Risks.Interactive Schema Explorer: A "Live Data" viewer where clicking a schema card opens a high-contrast, pitch-black header modal showing real records from the Excel source.Futuristic UI: A "Cybersecurity Dashboard" aesthetic featuring Glassmorphism, neon cyan accents, and a deep-navy slate theme.Excel-Powered Persistence: Bootstraps a database directly from 12 .xlsx files located in the public directory.🛠️ Tech StackFrontend: React (Vite)Database Engine: AlaSQL (In-memory SQL)Data Processing: XLSX (SheetJS)AI Orchestration: OpenRouter APIStyling: Modern CSS3 with Glassmorphism and Neon glow effects📊 Database Architecture (12 Tables)The system enforces strict referential integrity across the following tables:Core IdentityApplication LayerAccess & RiskGovernanceusersaccountsentitlement_valuesars_requestsuser_accountsendpointsaccount_entitlements1arstaskssecuritysystemsrolessodrisksrole_entitlements⚙️ Installation & SetupClone the repository:Bashgit clone https://github.com/YOUR_USERNAME/saviynt-bot-v2.git
+cd saviynt-bot-v2
+Install dependencies:Bashnpm install
+Configure API Key:Create a .env file in the root directory and add your OpenRouter key:Code snippetVITE_OPENROUTER_API_KEY=your_api_key_here
+Prepare Data:Ensure all 12 .xlsx files are present in the /public folder.Run Development Server:Bashnpm run dev
+📝 Sample QueriesMedium: "Show me all active users and the names of the security systems they have accounts on."Hard: "Find all privileged accounts that have no linked user but have a failed de-provisioning task."Expert: "Identify users who have a 'Finance' role and a manually assigned 'High' risk entitlement."🎨 UI CustomizationThe interface is built for "Military Grade" visibility:Header: Solid White .brand-title for high contrast.Tables: Pitch Black Headers with Neon Cyan text and Slate-Navy rows.Interactivity: Click any Schema Card to trigger a live data scan of the underlying Excel sheet.Disclaimer: This tool is a simulation for educational and demonstration purposes and is not an official Saviynt product.c8cd2
