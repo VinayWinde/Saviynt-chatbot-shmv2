@@ -33,6 +33,17 @@ RULES:
 - Column names: UPPERCASE.
 - Use LOWER(column) LIKE '%search%' for text search.
 
+STRICT OUTPUT RULE:
+You must ALWAYS return a JSON object with this exact structure, even for simple 'SELECT *' queries:
+{
+  "sql": "the sql string",
+  "answer": "short description",
+  "query_type": "endpoint_access",
+  "complexity": "low",
+  "tables_used": ["securitysystems"],
+  "columns": ["SYSTEMKEY", "SYSTEMNAME", "AUTOMATEDPROVISIONING", "STATUS"]
+}
+
 JSON STRUCTURE:
 {
   "answer": "Explanation of results",
